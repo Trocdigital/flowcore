@@ -6,13 +6,15 @@ authors = [
     {name = "Jesus Lara", email = "jlara@trocglobal.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.10.1"
+requires-python = ">=3.11.5,<3.14"
 
 dependencies = [
     # Azure integration
     "azure-teambots",
     # Flowtask + QuerySource and AI Parrot
-    "querysource",
+    # Raise both together: querysource 5.4.0 requires navigator-auth 1.0. Capped so the next major is adopted on purpose.
+    "querysource>=5.4.0",
+    "navigator-auth>=1.0.0,<2",
     #AI Parrot LLMS
     "ai-parrot[llms]",
     "certifi>=2026.10.19"
