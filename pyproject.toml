@@ -12,9 +12,9 @@ dependencies = [
     # Azure integration
     "azure-teambots",
     # Flowtask + QuerySource and AI Parrot
-    # Raise both together: querysource 5.4.0 requires navigator-auth 1.0. Capped so the next major is adopted on purpose.
+    # Raise both together: querysource 5.4.0 requires navigator-auth 1.x (1.1.1 is our minimum). Capped so the next major is adopted on purpose.
     "querysource>=5.4.0",
-    "navigator-auth>=1.0.0,<2",
+    "navigator-auth>=1.1.1,<2",
     #AI Parrot LLMS
     "ai-parrot[llms]",
     "certifi>=2026.10.19"
